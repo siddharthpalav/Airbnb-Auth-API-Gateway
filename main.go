@@ -4,13 +4,9 @@ import "AuthInGo/app"
 
 func main() {
 
-	cfg := app.Config{
-		Addr: ":3001",
-	}
+	cfg := app.NewConfig(":8080")
 
-	app := app.Application{
-		Config: cfg,
-	}
+	app := app.NewApplication(cfg)
 
 	app.Run()
 }
